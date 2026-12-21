@@ -34,7 +34,7 @@ Le raccourci ne marche que quand le jeu est au premier plan : ailleurs, Ctrl+D g
 
 **Ctrl+G** en jeu ouvre un guide pas à pas : trier tes waystones, les monter à 6 mods, les corrompre, puis récupérer celles qui valent cher. Chaque étape a son texte de recherche : clique sur **Copier**, puis colle-le dans la recherche de ton coffre. Seules les waystones concernées restent allumées.
 
-- **Étape 0** (facultative) : à coller dans la boutique d'un joueur, pour trouver des waystones à acheter pas cher. Règle le prix maximum en haut de la fenêtre.
+- **Étape 0** (facultative) : pour acheter des waystones pas chères. **Trade** ouvre la recherche sur le site de trade (waystones magiques seulement, car une rare coûte bien plus de gold à l'achat), et le texte à copier se colle dans la boutique d'un joueur. Règle le prix maximum en haut de la fenêtre.
 - **Étape 6** : les waystones RICHE et JACKPOT.
 - **Étape 7** : le reste qui se vend, surtout à petit prix.
 
